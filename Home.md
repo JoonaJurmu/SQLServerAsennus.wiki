@@ -3,4 +3,4 @@
 
 Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
 
-Asennuskerran (instance) nimi: `SQLExpress`
+Asennuskerran (instance) nimi: `SQLExpress`, ID ´SQLEXPRESS´
