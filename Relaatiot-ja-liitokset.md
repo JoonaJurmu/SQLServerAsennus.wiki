@@ -20,3 +20,7 @@ Avain kuvaa yhtä ja äärettömän merkki monta.
 Seuraavassa esimerkissä yhdellä työntekijällä on yksi työnimike. Relaatio on sallittu, mutta turha, sillä taulut voidaan yhdistää.
 
 ![javaw_Puocmvc57N](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/9804e8d1-326b-4686-aea1-988271fb90dc)
+
+Yhdistämisen jälkeen tilanne on tämä:
+
+![javaw_12KuVAE91A](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/a68c3088-2e53-4066-92b2-b0e0052d4d80)
