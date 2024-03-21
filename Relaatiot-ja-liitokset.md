@@ -7,3 +7,11 @@ Taulujen välisiä relaatioita on esim. seuraavat:
 * Yksi-moneen -> tavoite
 * Monta-moneen -> puretaan välittävän käsitteen (taulun) avulla kahdeksi yksi-moneen-relaatioksi
 
+
+![chrome_vlMVSQ8Kd8](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/b61378fd-4359-4c74-adaa-4a7b904d7abe)
+
+Ylläolevassa kuvassa on yksi-moneen-relaatio Työntekijä-taulun ja Liittymä-taulun välillä. Pallo tarkoittaa nollaa, pystyviiva yhtä ja haarukka montaa. Relaation tyyppi luetaan "yhdellä työntekijällä on nolla, yksi tai monta liittymää". Kuvassa on standardoitu esitystapa. Useimmat tietokannan hallintajärjestelmät esittävät tämän eri tavalla, esim. SQL Server näyttää relaation muodossa:
+
+![chrome_3EgaDWWmQt](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/76156018-562a-4d22-bd14-cbe38478eed2)
+
+Avain kuvaa yhtä ja äärettömän merkki monta.
