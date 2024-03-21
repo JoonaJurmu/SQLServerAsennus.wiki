@@ -24,3 +24,10 @@ Seuraavassa esimerkissä yhdellä työntekijällä on yksi työnimike. Relaatio 
 Yhdistämisen jälkeen tilanne on tämä:
 
 ![javaw_12KuVAE91A](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/a68c3088-2e53-4066-92b2-b0e0052d4d80)
+
+## Monta-moneen-relaatio
+Monta-moneen relaatiot ovat mahdollisia ja jopa sallittuja monissa SQL-toteutuksissa. Hyvä tapa on kuitenkin hankkiutua niistä eroon purkamalla relaatio kahdeksi yksi-moneen relaatioksi. Esimerkissä työntekijällä voi olla monta puhelinta, mutta yhtä puhelinta ei voi käyttää useampi henkilö:
+
+![javaw_mk2Yrwsqby](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/2f8c99e9-803b-4796-bd90-97cb8831ad71)
+
+Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumeroa ei voi kirjoittaa `liittymä`-tauluun toistamiseen, koska se on oltava taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `puhelimen käyttäjä`, joka käyttää viiteavaimina sekä `Puhelinnumero`a että `TyöntekijäID`:tä.
