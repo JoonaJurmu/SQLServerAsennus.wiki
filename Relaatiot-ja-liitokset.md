@@ -15,3 +15,8 @@ Ylläolevassa kuvassa on yksi-moneen-relaatio Työntekijä-taulun ja Liittymä-t
 ![chrome_3EgaDWWmQt](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/76156018-562a-4d22-bd14-cbe38478eed2)
 
 Avain kuvaa yhtä ja äärettömän merkki monta.
+
+## Yksi-yhteen relaatio
+Seuraavassa esimerkissä yhdellä työntekijällä on yksi työnimike. Relaatio on sallittu, mutta turha, sillä taulut voidaan yhdistää.
+
+![javaw_Puocmvc57N](https://github.com/JoonaJurmu/SQLServerAsennus/assets/156064173/9804e8d1-326b-4686-aea1-988271fb90dc)
